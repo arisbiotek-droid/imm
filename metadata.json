@@ -1,0 +1,10 @@
+{
+  "name": "Inventory IMM",
+  "description": "Sistem manajemen inventaris alat medis, pelacakan serial number, gambar barang, kondisi unit, penarikan kembali ke stok, dan sinkronisasi Google Sheets.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
